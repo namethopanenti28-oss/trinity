@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trinity Industrial Plug & Socket</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background-color: #009688; /* Trinity Greenish Blue */
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .logo {
+      display: block;
+      margin: 20px auto;
+      width: 160px;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .about {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .about h2 {
+      text-align: center;
+      color: #009688;
+    }
+
+    .about p {
+      line-height: 1.6;
+      font-size: 16px;
+      text-align: justify;
+    }
+
+    .products {
+      max-width: 900px;
+      margin: 30px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .product-card {
+      background-color: white;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: scale(1.05);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+
+    .product-card p {
+      font-weight: bold;
+      color: #00695c;
+      font-size: 16px;
+    }
+
+    .back-btn {
+      display: block;
+      width: 220px;
+      margin: 30px auto;
+      padding: 10px;
+      text-align: center;
+      background-color: #009688;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .back-btn:hover {
+      background-color: #00796b;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: #777;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>Trinity Industrial Plug & Socket</header>
+
+  <!-- LOGO -->
+  <img src="trinity.png" alt="Trinity Logo" class="logo">
+
+  <!-- ABOUT -->
+  <div class="about">
+    <h2>About Trinity</h2>
+    <p>
+      Trinity manufactures reliable industrial plugs, sockets, and connectors
+      designed for safe power distribution in industrial and commercial environments.
+      Their products are known for durability, compliance with international standards,
+      and ease of installation.
+    </p>
+  </div>
+
+  <!-- PRODUCTS -->
+  <div class="products">
+
+    <div class="product-card">
+      <img src="plug.jpg" alt="Trinity Industrial Plug">
+      <p>Industrial Plugs</p>
+    </div>
+
+    <div class="product-card">
+      <img src="socket.jpg" alt="Trinity Industrial Socket">
+      <p>Industrial Sockets</p>
+    </div>
+
+    <div class="product-card">
+      <img src="connector.jpg" alt="Trinity Connector">
+      <p>Connectors</p>
+    </div>
+
+  </div>
+
+  <!-- BACK BUTTON -->
+  <a href="../index.html" class="back-btn">⬅ Back to Brands</a>
+
+  <!-- FOOTER -->
+  <footer>
+    All brand names, logos, and trademarks are the property of their respective owners.
+    This website is for informational purposes only.
+  </footer>
+
+</body>
+</html>
